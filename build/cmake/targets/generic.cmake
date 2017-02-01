@@ -8,8 +8,6 @@
 ## Media Patent License 1.0 was not distributed with this source code in the
 ## PATENTS file, you can obtain it at www.aomedia.org/license/patent.
 ##
-cmake_minimum_required(VERSION 3.2)
-
 set(AOM_ARCH "generic")
 
 # TODO(tomfinegan): These must not be hard coded. They must be set based on
@@ -17,7 +15,6 @@ set(AOM_ARCH "generic")
 set(RTCD_CONFIG_AV1 "yes")
 set(RTCD_CONFIG_AV1_DECODER "yes")
 set(RTCD_CONFIG_AV1_ENCODER "yes")
-set(RTCD_CONFIG_DEPENDENCY_TRACKING "yes")
 set(RTCD_CONFIG_INSTALL_BINS "yes")
 set(RTCD_CONFIG_INSTALL_LIBS "yes")
 set(RTCD_CONFIG_GCC "yes")
