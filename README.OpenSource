@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "aom",
+        "License": "BSD-2-Clause",
+        "License File": "LICENSE",
+        "Version Number": "5d80673d723a5e2e268b124d81d425053823d875",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://aomedia.googlesource.com/aom.git@5d80673d723a5e2e268b124d81d425053823d875",
+        "Description": "第三方软件libaom，AV1编解码器库"
+    }
+]
